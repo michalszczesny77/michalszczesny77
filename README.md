@@ -16,4 +16,4 @@ Currently focused on **multi-agent terminal workflows, automation reliability, a
 - **[Angiography](https://github.com/Kolo-Naukowe-Axion/Angiography)** - Coronary artery stenosis detection with YOLO, SAM-VMNet, FastAPI, and React (KN Axion).
 - **[kolej-na-bezpieczenstwo-dzika-sciezka](https://github.com/michalszczesny77/kolej-na-bezpieczenstwo-dzika-sciezka)** - Award-winning PKP PLK AI competition project for mapping and prioritizing illegal railway crossings.
 
-[LinkedIn](https://www.linkedin.com/in/micha%C5%82-szcz%C4%99sny-066040256/)
+[LinkedIn](https://www.linkedin.com/in/michalszczesny77/)
